@@ -1,0 +1,46 @@
+/* style.css - shared style for every page.
+   Source: web_lab4.txt (Lab 4) - internal <style>, id/class selectors,
+   colours, padding, margin auto, float: left columns, border-radius,
+   opacity, box-shadow, a:link / a:visited / a:hover, img:hover.
+   Spec item 8 adds ONE @keyframes animation and transitions/transforms.
+   Colours: a simple warm restaurant palette, flat colours only -
+   cream background, dark brown text, brick red headings and buttons,
+   olive green and warm orange as the two accents. No gradients, no neon.
+   No frameworks - float layout only, per Lab 4. */
+body { margin: 0; background-color: #F5E9D3; font-family: Arial; color: #3B2314; }
+#page { width: 900px; margin: auto; background-color: #FFFDF5; padding: 10px; }
+.header { background-color: #B3402A; padding: 30px; text-align: center; color: #FFF8E7; border-radius: 20px; }
+/* Spec item 8: simple fade-and-slide animation, used on every hero heading. */
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0px); }
+}
+.hero { animation: fadeSlide 1s; }
+.header h1 { color: #FFF8E7; }
+h1 { color: #7A2E1D; }
+h2 { color: #B3402A; }
+h3 { color: #6B7A2A; }
+/* Spec item 9: horizontal navigation menu with a dropdown. */
+.navbar { background-color: #3B2314; padding: 10px; border-radius: 20px; overflow: hidden; }
+.navbar a { color: #FFF8E7; text-decoration: none; margin: 10px; font-size: 20px; }
+.navbar a:hover { color: #E67E22; }
+.navbar a:visited { color: #D8C9A3; }
+.dropdown { display: inline; position: relative; }
+.dropdown-content { display: none; position: absolute; background-color: #FFFDF5; box-shadow: 0 0 10px 10px rgba(59,35,20,0.25); }
+.dropdown-content a { display: block; color: #3B2314; margin: 5px; font-size: 16px; }
+.dropdown:hover .dropdown-content { display: block; }
+/* Float layout from web_lab4.txt: three columns side by side. */
+.column { float: left; width: 33%; text-align: center; padding-top: 10px; }
+.clear { clear: both; }
+table { border: 1px solid #3B2314; width: 100%; }
+th { background-color: #B3402A; color: #FFF8E7; }
+td { border: 1px solid #C9B18A; padding: 5px; }
+/* Spec item 8: transition + transform on hover, used on every card/image. */
+.card { background-color: #FFF3DC; padding: 10px; margin: 5px; border-radius: 20px; transition: transform 0.3s; }
+.card:hover { transform: scale(1.03); box-shadow: 0 0 10px 10px rgba(59,35,20,0.25); }
+img { border-radius: 20px; opacity: 0.9; }
+img:hover { opacity: 1; }
+.footer { text-align: center; padding: 10px; }
+input, select, textarea { margin: 5px; padding: 5px; }
+input[type="submit"] { background-color: #B3402A; color: #FFF8E7; border: none; padding: 8px; border-radius: 10px; }
+input[type="reset"] { background-color: #6B7A2A; color: #FFF8E7; border: none; padding: 8px; border-radius: 10px; }
